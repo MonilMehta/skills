@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Development"
+  short_description: "Build app features and verify the whole user flow"
+  default_prompt: "Use $app-development to build this feature in the existing app, test its success and recovery paths, and explain what you verified."

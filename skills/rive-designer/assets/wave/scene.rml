@@ -1,0 +1,68 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:7" styleId="0:5" width="320" height="180" name="Three-dot wave" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+        <Fill name="Cream">
+            <SolidColor colorValue="FFFFF5DF" name="Cream"/>
+        </Fill>
+        <Shape name="Left dot" x="110" y="66" id="0:14">
+            <Ellipse width="28" height="28" name="Circle"/>
+            <Fill name="Fill"><SolidColor name="Cobalt" colorValue="FF1544D6"/></Fill>
+        </Shape>
+        <Shape name="Middle dot" x="160" y="90" id="0:15">
+            <Ellipse width="28" height="28" name="Circle"/>
+            <Fill name="Fill"><SolidColor name="Cobalt" colorValue="FF1544D6"/></Fill>
+        </Shape>
+        <Shape name="Right dot" x="210" y="114" id="0:16">
+            <Ellipse width="28" height="28" name="Circle"/>
+            <Fill name="Fill"><SolidColor name="Cobalt" colorValue="FF1544D6"/></Fill>
+        </Shape>
+        <StateMachine name="Autoplay" id="0:7">
+            <StateMachineLayer name="Wave" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState>
+                    <StateTransition stateToId="0:12"/>
+                </EntryState>
+                <AnimationState x="200" animationId="0:6" id="0:12"/>
+            </StateMachineLayer>
+        </StateMachine>
+        <LinearAnimation loopValue="loop" duration="120" fps="60" name="Left to right" id="0:6">
+            <KeyedObject objectId="0:14">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="66" frame="0" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3642" y1="0" x2="0.6358" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="114" frame="60" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3642" y1="0" x2="0.6358" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="66" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:15">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="90" frame="0" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3266" y1="0.513" x2="0.638" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="66" frame="30" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3642" y1="0" x2="0.6358" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="114" frame="90" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.362" y1="0" x2="0.6734" y2="0.487"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="90" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:16">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="114" frame="0" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3642" y1="0" x2="0.6358" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="66" frame="60" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.3642" y1="0" x2="0.6358" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="114" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+</Rive>

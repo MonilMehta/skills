@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rive Designer"
+  short_description: "Turn motion references into editable Rive projects"
+  default_prompt: "Use $rive-designer to animate my reference, render a preview, and package the editable Rive project."
